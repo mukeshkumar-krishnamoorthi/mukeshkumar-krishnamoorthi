@@ -145,10 +145,10 @@ Repo links will be added here as each ships.
 
 ## GitHub Statistics
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mukeshkumar-krishnamoorthi&show_icons=true&theme=default&hide_border=true&count_private=true" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukeshkumar-krishnamoorthi&layout=compact&hide_border=true" height="165"/>
-</div> 
+</div>  -->
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mukeshkumar-krishnamoorthi&hide_border=true" height="165"/>
