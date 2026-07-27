@@ -29,7 +29,7 @@
   <p>
     <a href="mailto:mukeshkumar.krishnamoorthi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
     <a href="https://linkedin.com/in/mukesh-kumar-krishnamoorthi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-    <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+    <a href="https://github.com/mukeshkumar-krishnamoorthi"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
     <img src="https://komarev.com/ghpvc/?username=mukeshkumar-krishnamoorthi&style=flat-square&color=395B70" alt="profile views"/>
   </p>
 </div>
